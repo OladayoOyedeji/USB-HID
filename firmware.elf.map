@@ -14,6 +14,8 @@ Archive member included to satisfy reference by file (symbol)
                               /home/student/Desktop/Project/USB-HID/src/stubs.o (__errno)
 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-lock.o)
                               /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-puts.o) (__retarget_lock_acquire_recursive)
+/usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-strlen.o)
+                              /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o (strlen)
 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-freer.o)
                               /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-wsetup.o) (_free_r)
 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-mallocr.o)
@@ -140,7 +142,7 @@ Discarded input sections
  .text          0x00000000        0x0 /home/student/Desktop/Project/USB-HID/src/gpio.o
  .data          0x00000000        0x0 /home/student/Desktop/Project/USB-HID/src/gpio.o
  .bss           0x00000000        0x0 /home/student/Desktop/Project/USB-HID/src/gpio.o
- .debug_macro   0x00000000      0xae4 /home/student/Desktop/Project/USB-HID/src/gpio.o
+ .debug_macro   0x00000000      0xaea /home/student/Desktop/Project/USB-HID/src/gpio.o
  .debug_macro   0x00000000       0x22 /home/student/Desktop/Project/USB-HID/src/gpio.o
  .debug_macro   0x00000000       0x8e /home/student/Desktop/Project/USB-HID/src/gpio.o
  .debug_macro   0x00000000       0x51 /home/student/Desktop/Project/USB-HID/src/gpio.o
@@ -209,7 +211,7 @@ Discarded input sections
  .text          0x00000000        0x0 /home/student/Desktop/Project/USB-HID/src/i2c.o
  .data          0x00000000        0x0 /home/student/Desktop/Project/USB-HID/src/i2c.o
  .bss           0x00000000        0x0 /home/student/Desktop/Project/USB-HID/src/i2c.o
- .debug_macro   0x00000000      0xae4 /home/student/Desktop/Project/USB-HID/src/i2c.o
+ .debug_macro   0x00000000      0xaea /home/student/Desktop/Project/USB-HID/src/i2c.o
  .debug_macro   0x00000000       0x22 /home/student/Desktop/Project/USB-HID/src/i2c.o
  .debug_macro   0x00000000       0x8e /home/student/Desktop/Project/USB-HID/src/i2c.o
  .debug_macro   0x00000000       0x51 /home/student/Desktop/Project/USB-HID/src/i2c.o
@@ -277,7 +279,7 @@ Discarded input sections
  .text          0x00000000        0x0 /home/student/Desktop/Project/USB-HID/src/main.o
  .data          0x00000000        0x0 /home/student/Desktop/Project/USB-HID/src/main.o
  .bss           0x00000000        0x0 /home/student/Desktop/Project/USB-HID/src/main.o
- .debug_macro   0x00000000      0xae4 /home/student/Desktop/Project/USB-HID/src/main.o
+ .debug_macro   0x00000000      0xaea /home/student/Desktop/Project/USB-HID/src/main.o
  .debug_macro   0x00000000       0x22 /home/student/Desktop/Project/USB-HID/src/main.o
  .debug_macro   0x00000000       0x8e /home/student/Desktop/Project/USB-HID/src/main.o
  .debug_macro   0x00000000       0x51 /home/student/Desktop/Project/USB-HID/src/main.o
@@ -346,7 +348,7 @@ Discarded input sections
  .text          0x00000000        0x0 /home/student/Desktop/Project/USB-HID/src/mpu6050.o
  .data          0x00000000        0x0 /home/student/Desktop/Project/USB-HID/src/mpu6050.o
  .bss           0x00000000        0x0 /home/student/Desktop/Project/USB-HID/src/mpu6050.o
- .debug_macro   0x00000000      0xae4 /home/student/Desktop/Project/USB-HID/src/mpu6050.o
+ .debug_macro   0x00000000      0xaea /home/student/Desktop/Project/USB-HID/src/mpu6050.o
  .debug_macro   0x00000000       0x22 /home/student/Desktop/Project/USB-HID/src/mpu6050.o
  .debug_macro   0x00000000       0x8e /home/student/Desktop/Project/USB-HID/src/mpu6050.o
  .debug_macro   0x00000000       0x51 /home/student/Desktop/Project/USB-HID/src/mpu6050.o
@@ -421,7 +423,7 @@ Discarded input sections
  .text._getpid  0x00000000        0x4 /home/student/Desktop/Project/USB-HID/src/stubs.o
  .text._kill    0x00000000       0x10 /home/student/Desktop/Project/USB-HID/src/stubs.o
  .text._exit    0x00000000        0x2 /home/student/Desktop/Project/USB-HID/src/stubs.o
- .debug_macro   0x00000000      0xae4 /home/student/Desktop/Project/USB-HID/src/stubs.o
+ .debug_macro   0x00000000      0xaea /home/student/Desktop/Project/USB-HID/src/stubs.o
  .debug_macro   0x00000000       0x22 /home/student/Desktop/Project/USB-HID/src/stubs.o
  .debug_macro   0x00000000       0x2a /home/student/Desktop/Project/USB-HID/src/stubs.o
  .debug_macro   0x00000000       0x3c /home/student/Desktop/Project/USB-HID/src/stubs.o
@@ -473,7 +475,7 @@ Discarded input sections
  .text          0x00000000        0x0 /home/student/Desktop/Project/USB-HID/src/sysclock.o
  .data          0x00000000        0x0 /home/student/Desktop/Project/USB-HID/src/sysclock.o
  .bss           0x00000000        0x0 /home/student/Desktop/Project/USB-HID/src/sysclock.o
- .debug_macro   0x00000000      0xae4 /home/student/Desktop/Project/USB-HID/src/sysclock.o
+ .debug_macro   0x00000000      0xaea /home/student/Desktop/Project/USB-HID/src/sysclock.o
  .debug_macro   0x00000000       0x22 /home/student/Desktop/Project/USB-HID/src/sysclock.o
  .debug_macro   0x00000000       0x8e /home/student/Desktop/Project/USB-HID/src/sysclock.o
  .debug_macro   0x00000000       0x51 /home/student/Desktop/Project/USB-HID/src/sysclock.o
@@ -543,7 +545,7 @@ Discarded input sections
  .text          0x00000000        0x0 /home/student/Desktop/Project/USB-HID/src/systick.o
  .data          0x00000000        0x0 /home/student/Desktop/Project/USB-HID/src/systick.o
  .bss           0x00000000        0x0 /home/student/Desktop/Project/USB-HID/src/systick.o
- .debug_macro   0x00000000      0xae4 /home/student/Desktop/Project/USB-HID/src/systick.o
+ .debug_macro   0x00000000      0xaea /home/student/Desktop/Project/USB-HID/src/systick.o
  .debug_macro   0x00000000       0x22 /home/student/Desktop/Project/USB-HID/src/systick.o
  .debug_macro   0x00000000       0x8e /home/student/Desktop/Project/USB-HID/src/systick.o
  .debug_macro   0x00000000       0x51 /home/student/Desktop/Project/USB-HID/src/systick.o
@@ -618,7 +620,7 @@ Discarded input sections
                 0x00000000        0x6 /home/student/Desktop/Project/USB-HID/src/uart.o
  .text.uart_write_buf
                 0x00000000       0x1c /home/student/Desktop/Project/USB-HID/src/uart.o
- .debug_macro   0x00000000      0xae4 /home/student/Desktop/Project/USB-HID/src/uart.o
+ .debug_macro   0x00000000      0xaea /home/student/Desktop/Project/USB-HID/src/uart.o
  .debug_macro   0x00000000       0x22 /home/student/Desktop/Project/USB-HID/src/uart.o
  .debug_macro   0x00000000       0x8e /home/student/Desktop/Project/USB-HID/src/uart.o
  .debug_macro   0x00000000       0x51 /home/student/Desktop/Project/USB-HID/src/uart.o
@@ -650,6 +652,129 @@ Discarded input sections
  .debug_macro   0x00000000       0x10 /home/student/Desktop/Project/USB-HID/src/uart.o
  .debug_macro   0x00000000       0x42 /home/student/Desktop/Project/USB-HID/src/uart.o
  .debug_macro   0x00000000       0x82 /home/student/Desktop/Project/USB-HID/src/uart.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .group         0x00000000        0xc /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .text          0x00000000        0x0 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .data          0x00000000        0x0 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .bss           0x00000000        0x0 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .text.tud_descriptor_device_cb
+                0x00000000        0x8 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .text.tud_hid_descriptor_report_cb
+                0x00000000        0x8 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .text.tud_descriptor_configuration_cb
+                0x00000000        0x8 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .text.tud_descriptor_string_cb
+                0x00000000       0x98 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .rodata.hex.0  0x00000000       0x11 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .bss._desc_str
+                0x00000000       0x42 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .rodata.str1.4
+                0x00000000       0x17 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .rodata.string_desc_arr
+                0x00000000       0x10 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .rodata.__compound_literal.0
+                0x00000000        0x2 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .rodata.desc_configuration
+                0x00000000       0x29 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .rodata.desc_hid_report
+                0x00000000       0x22 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .rodata.desc_device
+                0x00000000       0x12 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_info    0x00000000      0x7d9 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_abbrev  0x00000000      0x1fa /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_loclists
+                0x00000000      0x19c /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_aranges
+                0x00000000       0x38 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_rnglists
+                0x00000000       0x42 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000      0x218 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000      0xaea /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000       0xa6 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000       0x10 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000       0x22 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000       0x8e /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000       0x51 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000      0x103 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000       0x6a /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000      0x1df /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000       0x6d /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000       0x2a /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000       0x3c /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000       0x3a /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000       0x89 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000      0x460 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000      0x12e /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000      0x364 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000       0x16 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000       0x4a /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000       0x34 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000       0x10 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000       0x58 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000      0x1e5 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000       0x10 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000       0x3c /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000      0x1e9 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000      0x41a /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000       0x7c /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000       0x79 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000      0x306 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000       0x46 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000       0x48 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000      0x118 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000       0x10 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000       0x28 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000       0x33 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000       0x25 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000      0x4ae /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000      0x80d /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000       0x50 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_macro   0x00000000       0x20 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_line    0x00000000      0x4c8 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_str     0x00000000    0x1d5a2 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .comment       0x00000000       0x24 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .debug_frame   0x00000000       0x58 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
+ .ARM.attributes
+                0x00000000       0x34 /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
  .text          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-printf.o)
  .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-printf.o)
  .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-printf.o)
@@ -713,6 +838,22 @@ Discarded input sections
                 0x00000000        0x1 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-lock.o)
  .bss.__lock___atexit_recursive_mutex
                 0x00000000        0x1 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-lock.o)
+ .text          0x00000000       0x10 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-strlen.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-strlen.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-strlen.o)
+ .ARM.extab     0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-strlen.o)
+ .ARM.exidx     0x00000000        0x8 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-strlen.o)
+ .debug_line    0x00000000       0x4f /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-strlen.o)
+ .debug_line_str
+                0x00000000       0xc7 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-strlen.o)
+ .debug_info    0x00000000       0x31 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-strlen.o)
+ .debug_abbrev  0x00000000       0x28 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-strlen.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-strlen.o)
+ .debug_str     0x00000000       0xda /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-strlen.o)
+ .debug_frame   0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-strlen.o)
+ .ARM.attributes
+                0x00000000       0x17 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-strlen.o)
  .text          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-freer.o)
  .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-freer.o)
  .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-freer.o)
@@ -903,6 +1044,7 @@ LOAD /home/student/Desktop/Project/USB-HID/src/stubs.o
 LOAD /home/student/Desktop/Project/USB-HID/src/sysclock.o
 LOAD /home/student/Desktop/Project/USB-HID/src/systick.o
 LOAD /home/student/Desktop/Project/USB-HID/src/uart.o
+LOAD /home/student/Desktop/Project/USB-HID/src/usb_descriptors.o
 LOAD /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a
 LOAD /usr/lib/gcc/arm-none-eabi/15.2.0/thumb/v7e-m+fp/hard/libgcc.a
                 0x20017000                        _estack = (ORIGIN (sram) + LENGTH (sram))
@@ -1595,77 +1737,77 @@ LOAD linker stubs
  .debug_rnglists
                 0x00000554       0x13 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-writer.o)
 
-.debug_macro    0x00000000     0x399f
+.debug_macro    0x00000000     0x39a5
  .debug_macro   0x00000000      0x1c4 /home/student/Desktop/Project/USB-HID/src/boot.o
- .debug_macro   0x000001c4      0xae4 /home/student/Desktop/Project/USB-HID/src/boot.o
- .debug_macro   0x00000ca8       0x22 /home/student/Desktop/Project/USB-HID/src/boot.o
- .debug_macro   0x00000cca       0x8e /home/student/Desktop/Project/USB-HID/src/boot.o
- .debug_macro   0x00000d58       0x51 /home/student/Desktop/Project/USB-HID/src/boot.o
- .debug_macro   0x00000da9      0x103 /home/student/Desktop/Project/USB-HID/src/boot.o
- .debug_macro   0x00000eac       0x6a /home/student/Desktop/Project/USB-HID/src/boot.o
- .debug_macro   0x00000f16      0x1df /home/student/Desktop/Project/USB-HID/src/boot.o
- .debug_macro   0x000010f5       0x10 /home/student/Desktop/Project/USB-HID/src/boot.o
- .debug_macro   0x00001105      0x1a5 /home/student/Desktop/Project/USB-HID/src/boot.o
- .debug_macro   0x000012aa       0x6d /home/student/Desktop/Project/USB-HID/src/boot.o
- .debug_macro   0x00001317       0x2a /home/student/Desktop/Project/USB-HID/src/boot.o
- .debug_macro   0x00001341       0x3c /home/student/Desktop/Project/USB-HID/src/boot.o
- .debug_macro   0x0000137d       0x34 /home/student/Desktop/Project/USB-HID/src/boot.o
- .debug_macro   0x000013b1       0x16 /home/student/Desktop/Project/USB-HID/src/boot.o
- .debug_macro   0x000013c7       0x3c /home/student/Desktop/Project/USB-HID/src/boot.o
- .debug_macro   0x00001403      0x364 /home/student/Desktop/Project/USB-HID/src/boot.o
- .debug_macro   0x00001767       0x10 /home/student/Desktop/Project/USB-HID/src/boot.o
- .debug_macro   0x00001777       0x16 /home/student/Desktop/Project/USB-HID/src/boot.o
- .debug_macro   0x0000178d       0x4a /home/student/Desktop/Project/USB-HID/src/boot.o
- .debug_macro   0x000017d7       0x34 /home/student/Desktop/Project/USB-HID/src/boot.o
- .debug_macro   0x0000180b       0x10 /home/student/Desktop/Project/USB-HID/src/boot.o
- .debug_macro   0x0000181b       0x58 /home/student/Desktop/Project/USB-HID/src/boot.o
- .debug_macro   0x00001873      0x1e5 /home/student/Desktop/Project/USB-HID/src/boot.o
- .debug_macro   0x00001a58       0x16 /home/student/Desktop/Project/USB-HID/src/boot.o
- .debug_macro   0x00001a6e       0x16 /home/student/Desktop/Project/USB-HID/src/boot.o
- .debug_macro   0x00001a84      0x170 /home/student/Desktop/Project/USB-HID/src/boot.o
- .debug_macro   0x00001bf4       0x22 /home/student/Desktop/Project/USB-HID/src/boot.o
- .debug_macro   0x00001c16       0x28 /home/student/Desktop/Project/USB-HID/src/boot.o
- .debug_macro   0x00001c3e       0x11 /home/student/Desktop/Project/USB-HID/src/boot.o
- .debug_macro   0x00001c4f       0x10 /home/student/Desktop/Project/USB-HID/src/boot.o
- .debug_macro   0x00001c5f       0x11 /home/student/Desktop/Project/USB-HID/src/boot.o
- .debug_macro   0x00001c70       0x31 /home/student/Desktop/Project/USB-HID/src/boot.o
- .debug_macro   0x00001ca1       0x42 /home/student/Desktop/Project/USB-HID/src/boot.o
- .debug_macro   0x00001ce3       0x82 /home/student/Desktop/Project/USB-HID/src/boot.o
- .debug_macro   0x00001d65      0x1ca /home/student/Desktop/Project/USB-HID/src/gpio.o
- .debug_macro   0x00001f2f      0x1d4 /home/student/Desktop/Project/USB-HID/src/i2c.o
- .debug_macro   0x00002103       0x3c /home/student/Desktop/Project/USB-HID/src/i2c.o
- .debug_macro   0x0000213f      0x1d0 /home/student/Desktop/Project/USB-HID/src/main.o
- .debug_macro   0x0000230f       0x22 /home/student/Desktop/Project/USB-HID/src/main.o
- .debug_macro   0x00002331      0x1dd /home/student/Desktop/Project/USB-HID/src/mpu6050.o
- .debug_macro   0x0000250e       0x46 /home/student/Desktop/Project/USB-HID/src/mpu6050.o
- .debug_macro   0x00002554       0x40 /home/student/Desktop/Project/USB-HID/src/mpu6050.o
- .debug_macro   0x00002594      0x1e2 /home/student/Desktop/Project/USB-HID/src/stubs.o
- .debug_macro   0x00002776       0x10 /home/student/Desktop/Project/USB-HID/src/stubs.o
- .debug_macro   0x00002786       0x67 /home/student/Desktop/Project/USB-HID/src/stubs.o
- .debug_macro   0x000027ed       0x94 /home/student/Desktop/Project/USB-HID/src/stubs.o
- .debug_macro   0x00002881       0x57 /home/student/Desktop/Project/USB-HID/src/stubs.o
- .debug_macro   0x000028d8      0x23c /home/student/Desktop/Project/USB-HID/src/stubs.o
- .debug_macro   0x00002b14       0x16 /home/student/Desktop/Project/USB-HID/src/stubs.o
- .debug_macro   0x00002b2a       0x10 /home/student/Desktop/Project/USB-HID/src/stubs.o
- .debug_macro   0x00002b3a       0x10 /home/student/Desktop/Project/USB-HID/src/stubs.o
- .debug_macro   0x00002b4a       0x10 /home/student/Desktop/Project/USB-HID/src/stubs.o
- .debug_macro   0x00002b5a       0x10 /home/student/Desktop/Project/USB-HID/src/stubs.o
- .debug_macro   0x00002b6a       0x1c /home/student/Desktop/Project/USB-HID/src/stubs.o
- .debug_macro   0x00002b86       0x52 /home/student/Desktop/Project/USB-HID/src/stubs.o
- .debug_macro   0x00002bd8       0x22 /home/student/Desktop/Project/USB-HID/src/stubs.o
- .debug_macro   0x00002bfa       0x10 /home/student/Desktop/Project/USB-HID/src/stubs.o
- .debug_macro   0x00002c0a       0x52 /home/student/Desktop/Project/USB-HID/src/stubs.o
- .debug_macro   0x00002c5c       0xcf /home/student/Desktop/Project/USB-HID/src/stubs.o
- .debug_macro   0x00002d2b       0x1c /home/student/Desktop/Project/USB-HID/src/stubs.o
- .debug_macro   0x00002d47       0x3d /home/student/Desktop/Project/USB-HID/src/stubs.o
- .debug_macro   0x00002d84       0x35 /home/student/Desktop/Project/USB-HID/src/stubs.o
- .debug_macro   0x00002db9      0x12c /home/student/Desktop/Project/USB-HID/src/stubs.o
- .debug_macro   0x00002ee5       0x16 /home/student/Desktop/Project/USB-HID/src/stubs.o
- .debug_macro   0x00002efb      0x51a /home/student/Desktop/Project/USB-HID/src/stubs.o
- .debug_macro   0x00003415      0x1c2 /home/student/Desktop/Project/USB-HID/src/sysclock.o
- .debug_macro   0x000035d7      0x1c9 /home/student/Desktop/Project/USB-HID/src/systick.o
- .debug_macro   0x000037a0      0x1d4 /home/student/Desktop/Project/USB-HID/src/uart.o
- .debug_macro   0x00003974       0x2b /home/student/Desktop/Project/USB-HID/src/uart.o
+ .debug_macro   0x000001c4      0xaea /home/student/Desktop/Project/USB-HID/src/boot.o
+ .debug_macro   0x00000cae       0x22 /home/student/Desktop/Project/USB-HID/src/boot.o
+ .debug_macro   0x00000cd0       0x8e /home/student/Desktop/Project/USB-HID/src/boot.o
+ .debug_macro   0x00000d5e       0x51 /home/student/Desktop/Project/USB-HID/src/boot.o
+ .debug_macro   0x00000daf      0x103 /home/student/Desktop/Project/USB-HID/src/boot.o
+ .debug_macro   0x00000eb2       0x6a /home/student/Desktop/Project/USB-HID/src/boot.o
+ .debug_macro   0x00000f1c      0x1df /home/student/Desktop/Project/USB-HID/src/boot.o
+ .debug_macro   0x000010fb       0x10 /home/student/Desktop/Project/USB-HID/src/boot.o
+ .debug_macro   0x0000110b      0x1a5 /home/student/Desktop/Project/USB-HID/src/boot.o
+ .debug_macro   0x000012b0       0x6d /home/student/Desktop/Project/USB-HID/src/boot.o
+ .debug_macro   0x0000131d       0x2a /home/student/Desktop/Project/USB-HID/src/boot.o
+ .debug_macro   0x00001347       0x3c /home/student/Desktop/Project/USB-HID/src/boot.o
+ .debug_macro   0x00001383       0x34 /home/student/Desktop/Project/USB-HID/src/boot.o
+ .debug_macro   0x000013b7       0x16 /home/student/Desktop/Project/USB-HID/src/boot.o
+ .debug_macro   0x000013cd       0x3c /home/student/Desktop/Project/USB-HID/src/boot.o
+ .debug_macro   0x00001409      0x364 /home/student/Desktop/Project/USB-HID/src/boot.o
+ .debug_macro   0x0000176d       0x10 /home/student/Desktop/Project/USB-HID/src/boot.o
+ .debug_macro   0x0000177d       0x16 /home/student/Desktop/Project/USB-HID/src/boot.o
+ .debug_macro   0x00001793       0x4a /home/student/Desktop/Project/USB-HID/src/boot.o
+ .debug_macro   0x000017dd       0x34 /home/student/Desktop/Project/USB-HID/src/boot.o
+ .debug_macro   0x00001811       0x10 /home/student/Desktop/Project/USB-HID/src/boot.o
+ .debug_macro   0x00001821       0x58 /home/student/Desktop/Project/USB-HID/src/boot.o
+ .debug_macro   0x00001879      0x1e5 /home/student/Desktop/Project/USB-HID/src/boot.o
+ .debug_macro   0x00001a5e       0x16 /home/student/Desktop/Project/USB-HID/src/boot.o
+ .debug_macro   0x00001a74       0x16 /home/student/Desktop/Project/USB-HID/src/boot.o
+ .debug_macro   0x00001a8a      0x170 /home/student/Desktop/Project/USB-HID/src/boot.o
+ .debug_macro   0x00001bfa       0x22 /home/student/Desktop/Project/USB-HID/src/boot.o
+ .debug_macro   0x00001c1c       0x28 /home/student/Desktop/Project/USB-HID/src/boot.o
+ .debug_macro   0x00001c44       0x11 /home/student/Desktop/Project/USB-HID/src/boot.o
+ .debug_macro   0x00001c55       0x10 /home/student/Desktop/Project/USB-HID/src/boot.o
+ .debug_macro   0x00001c65       0x11 /home/student/Desktop/Project/USB-HID/src/boot.o
+ .debug_macro   0x00001c76       0x31 /home/student/Desktop/Project/USB-HID/src/boot.o
+ .debug_macro   0x00001ca7       0x42 /home/student/Desktop/Project/USB-HID/src/boot.o
+ .debug_macro   0x00001ce9       0x82 /home/student/Desktop/Project/USB-HID/src/boot.o
+ .debug_macro   0x00001d6b      0x1ca /home/student/Desktop/Project/USB-HID/src/gpio.o
+ .debug_macro   0x00001f35      0x1d4 /home/student/Desktop/Project/USB-HID/src/i2c.o
+ .debug_macro   0x00002109       0x3c /home/student/Desktop/Project/USB-HID/src/i2c.o
+ .debug_macro   0x00002145      0x1d0 /home/student/Desktop/Project/USB-HID/src/main.o
+ .debug_macro   0x00002315       0x22 /home/student/Desktop/Project/USB-HID/src/main.o
+ .debug_macro   0x00002337      0x1dd /home/student/Desktop/Project/USB-HID/src/mpu6050.o
+ .debug_macro   0x00002514       0x46 /home/student/Desktop/Project/USB-HID/src/mpu6050.o
+ .debug_macro   0x0000255a       0x40 /home/student/Desktop/Project/USB-HID/src/mpu6050.o
+ .debug_macro   0x0000259a      0x1e2 /home/student/Desktop/Project/USB-HID/src/stubs.o
+ .debug_macro   0x0000277c       0x10 /home/student/Desktop/Project/USB-HID/src/stubs.o
+ .debug_macro   0x0000278c       0x67 /home/student/Desktop/Project/USB-HID/src/stubs.o
+ .debug_macro   0x000027f3       0x94 /home/student/Desktop/Project/USB-HID/src/stubs.o
+ .debug_macro   0x00002887       0x57 /home/student/Desktop/Project/USB-HID/src/stubs.o
+ .debug_macro   0x000028de      0x23c /home/student/Desktop/Project/USB-HID/src/stubs.o
+ .debug_macro   0x00002b1a       0x16 /home/student/Desktop/Project/USB-HID/src/stubs.o
+ .debug_macro   0x00002b30       0x10 /home/student/Desktop/Project/USB-HID/src/stubs.o
+ .debug_macro   0x00002b40       0x10 /home/student/Desktop/Project/USB-HID/src/stubs.o
+ .debug_macro   0x00002b50       0x10 /home/student/Desktop/Project/USB-HID/src/stubs.o
+ .debug_macro   0x00002b60       0x10 /home/student/Desktop/Project/USB-HID/src/stubs.o
+ .debug_macro   0x00002b70       0x1c /home/student/Desktop/Project/USB-HID/src/stubs.o
+ .debug_macro   0x00002b8c       0x52 /home/student/Desktop/Project/USB-HID/src/stubs.o
+ .debug_macro   0x00002bde       0x22 /home/student/Desktop/Project/USB-HID/src/stubs.o
+ .debug_macro   0x00002c00       0x10 /home/student/Desktop/Project/USB-HID/src/stubs.o
+ .debug_macro   0x00002c10       0x52 /home/student/Desktop/Project/USB-HID/src/stubs.o
+ .debug_macro   0x00002c62       0xcf /home/student/Desktop/Project/USB-HID/src/stubs.o
+ .debug_macro   0x00002d31       0x1c /home/student/Desktop/Project/USB-HID/src/stubs.o
+ .debug_macro   0x00002d4d       0x3d /home/student/Desktop/Project/USB-HID/src/stubs.o
+ .debug_macro   0x00002d8a       0x35 /home/student/Desktop/Project/USB-HID/src/stubs.o
+ .debug_macro   0x00002dbf      0x12c /home/student/Desktop/Project/USB-HID/src/stubs.o
+ .debug_macro   0x00002eeb       0x16 /home/student/Desktop/Project/USB-HID/src/stubs.o
+ .debug_macro   0x00002f01      0x51a /home/student/Desktop/Project/USB-HID/src/stubs.o
+ .debug_macro   0x0000341b      0x1c2 /home/student/Desktop/Project/USB-HID/src/sysclock.o
+ .debug_macro   0x000035dd      0x1c9 /home/student/Desktop/Project/USB-HID/src/systick.o
+ .debug_macro   0x000037a6      0x1d4 /home/student/Desktop/Project/USB-HID/src/uart.o
+ .debug_macro   0x0000397a       0x2b /home/student/Desktop/Project/USB-HID/src/uart.o
 
 .debug_line     0x00000000     0x7185
  .debug_line    0x00000000      0x2ee /home/student/Desktop/Project/USB-HID/src/boot.o
@@ -1704,76 +1846,76 @@ LOAD linker stubs
  .debug_line    0x00006f1c      0x1e5 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-writer.o)
  .debug_line    0x00007101       0x84 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-memchr.o)
 
-.debug_str      0x00000000     0xbdb8
- .debug_str     0x00000000     0xbdb8 /home/student/Desktop/Project/USB-HID/src/boot.o
-                               0x7b19 (size before relaxing)
- .debug_str     0x0000bdb8        0x0 /home/student/Desktop/Project/USB-HID/src/gpio.o
-                               0x7cbf (size before relaxing)
- .debug_str     0x0000bdb8        0x0 /home/student/Desktop/Project/USB-HID/src/i2c.o
-                               0x83ea (size before relaxing)
- .debug_str     0x0000bdb8        0x0 /home/student/Desktop/Project/USB-HID/src/main.o
-                               0x86f6 (size before relaxing)
- .debug_str     0x0000bdb8        0x0 /home/student/Desktop/Project/USB-HID/src/mpu6050.o
-                               0x7cda (size before relaxing)
- .debug_str     0x0000bdb8        0x0 /home/student/Desktop/Project/USB-HID/src/stubs.o
-                               0x878d (size before relaxing)
- .debug_str     0x0000bdb8        0x0 /home/student/Desktop/Project/USB-HID/src/sysclock.o
-                               0x8306 (size before relaxing)
- .debug_str     0x0000bdb8        0x0 /home/student/Desktop/Project/USB-HID/src/systick.o
-                               0x7ad7 (size before relaxing)
- .debug_str     0x0000bdb8        0x0 /home/student/Desktop/Project/USB-HID/src/uart.o
-                               0x8384 (size before relaxing)
- .debug_str     0x0000bdb8        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-printf.o)
+.debug_str      0x00000000     0xbdd5
+ .debug_str     0x00000000     0xbdd5 /home/student/Desktop/Project/USB-HID/src/boot.o
+                               0x7b36 (size before relaxing)
+ .debug_str     0x0000bdd5        0x0 /home/student/Desktop/Project/USB-HID/src/gpio.o
+                               0x7cdc (size before relaxing)
+ .debug_str     0x0000bdd5        0x0 /home/student/Desktop/Project/USB-HID/src/i2c.o
+                               0x8407 (size before relaxing)
+ .debug_str     0x0000bdd5        0x0 /home/student/Desktop/Project/USB-HID/src/main.o
+                               0x8713 (size before relaxing)
+ .debug_str     0x0000bdd5        0x0 /home/student/Desktop/Project/USB-HID/src/mpu6050.o
+                               0x7cf7 (size before relaxing)
+ .debug_str     0x0000bdd5        0x0 /home/student/Desktop/Project/USB-HID/src/stubs.o
+                               0x87aa (size before relaxing)
+ .debug_str     0x0000bdd5        0x0 /home/student/Desktop/Project/USB-HID/src/sysclock.o
+                               0x8323 (size before relaxing)
+ .debug_str     0x0000bdd5        0x0 /home/student/Desktop/Project/USB-HID/src/systick.o
+                               0x7af4 (size before relaxing)
+ .debug_str     0x0000bdd5        0x0 /home/student/Desktop/Project/USB-HID/src/uart.o
+                               0x83a1 (size before relaxing)
+ .debug_str     0x0000bdd5        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-printf.o)
                                 0x53a (size before relaxing)
- .debug_str     0x0000bdb8        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-puts.o)
+ .debug_str     0x0000bdd5        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-puts.o)
                                 0x58a (size before relaxing)
- .debug_str     0x0000bdb8        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-wbuf.o)
+ .debug_str     0x0000bdd5        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-wbuf.o)
                                 0x535 (size before relaxing)
- .debug_str     0x0000bdb8        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-wsetup.o)
+ .debug_str     0x0000bdd5        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-wsetup.o)
                                 0x530 (size before relaxing)
- .debug_str     0x0000bdb8        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-impure.o)
+ .debug_str     0x0000bdd5        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-impure.o)
                                 0x4ff (size before relaxing)
- .debug_str     0x0000bdb8        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-lock.o)
+ .debug_str     0x0000bdd5        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-lock.o)
                                 0x376 (size before relaxing)
- .debug_str     0x0000bdb8        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-freer.o)
+ .debug_str     0x0000bdd5        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-freer.o)
                                 0x57f (size before relaxing)
- .debug_str     0x0000bdb8        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-mallocr.o)
+ .debug_str     0x0000bdd5        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-mallocr.o)
                                 0x5e0 (size before relaxing)
- .debug_str     0x0000bdb8        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-mlock.o)
+ .debug_str     0x0000bdd5        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-mlock.o)
                                 0x581 (size before relaxing)
- .debug_str     0x0000bdb8        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-nano-vfprintf.o)
+ .debug_str     0x0000bdd5        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-nano-vfprintf.o)
                                 0x8b0 (size before relaxing)
- .debug_str     0x0000bdb8        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-nano-vfprintf_i.o)
+ .debug_str     0x0000bdd5        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-nano-vfprintf_i.o)
                                 0x7de (size before relaxing)
- .debug_str     0x0000bdb8        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-fflush.o)
+ .debug_str     0x0000bdd5        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-fflush.o)
                                 0x5ca (size before relaxing)
- .debug_str     0x0000bdb8        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-findfp.o)
+ .debug_str     0x0000bdd5        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-findfp.o)
                                 0x782 (size before relaxing)
- .debug_str     0x0000bdb8        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-fwalk.o)
+ .debug_str     0x0000bdd5        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-fwalk.o)
                                 0x50f (size before relaxing)
- .debug_str     0x0000bdb8        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-makebuf.o)
+ .debug_str     0x0000bdd5        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-makebuf.o)
                                 0x692 (size before relaxing)
- .debug_str     0x0000bdb8        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-stdio.o)
+ .debug_str     0x0000bdd5        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-stdio.o)
                                 0x56c (size before relaxing)
- .debug_str     0x0000bdb8        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-memset.o)
+ .debug_str     0x0000bdd5        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-memset.o)
                                 0x1df (size before relaxing)
- .debug_str     0x0000bdb8        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-closer.o)
+ .debug_str     0x0000bdd5        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-closer.o)
                                 0x4f5 (size before relaxing)
- .debug_str     0x0000bdb8        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-reent.o)
+ .debug_str     0x0000bdd5        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-reent.o)
                                 0x51e (size before relaxing)
- .debug_str     0x0000bdb8        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-fstatr.o)
+ .debug_str     0x0000bdd5        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-fstatr.o)
                                 0x647 (size before relaxing)
- .debug_str     0x0000bdb8        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-isattyr.o)
+ .debug_str     0x0000bdd5        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-isattyr.o)
                                 0x4ff (size before relaxing)
- .debug_str     0x0000bdb8        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-lseekr.o)
+ .debug_str     0x0000bdd5        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-lseekr.o)
                                 0x503 (size before relaxing)
- .debug_str     0x0000bdb8        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-readr.o)
+ .debug_str     0x0000bdd5        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-readr.o)
                                 0x503 (size before relaxing)
- .debug_str     0x0000bdb8        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-sbrkr.o)
+ .debug_str     0x0000bdd5        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-sbrkr.o)
                                 0x508 (size before relaxing)
- .debug_str     0x0000bdb8        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-writer.o)
+ .debug_str     0x0000bdd5        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-writer.o)
                                 0x505 (size before relaxing)
- .debug_str     0x0000bdb8        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-memchr.o)
+ .debug_str     0x0000bdd5        0x0 /usr/lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-memchr.o)
                                  0xc9 (size before relaxing)
 
 .comment        0x00000000       0x46

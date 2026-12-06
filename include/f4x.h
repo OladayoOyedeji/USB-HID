@@ -23,5 +23,6 @@
 #include "uart.h"
 #include "i2c.h"
 #include "mpu6050.h"
+#include "tusb_config.h"
 
 #endif /* __F4X_H */
